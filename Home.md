@@ -2,7 +2,7 @@
 
 Here I show how I a little about my protection in my laptop and some basic protection when configuring a centos 7 server
 
-Basically, three thins:
+Basically, three things:
 * Iptables
 * fail2ban (avoid ddos)
 * ssh (change port)
